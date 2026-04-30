@@ -1,0 +1,6 @@
+Server Health Report:
+web-01 is HEALTHY with CPU usage at 45%
+web-02 CPU usage is critical -alert! 92%
+db-01 is DOWN - alert!
+db-02 CPU usage is high: 78%
+End of Report.
